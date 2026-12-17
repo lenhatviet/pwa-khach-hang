@@ -1,0 +1,2 @@
+-- Schema SQLite được khởi tạo tự động khi backend chạy lần đầu.
+-- File này để tham khảo; xem backend/src/db.js để biết đầy đủ schema và dữ liệu mẫu.

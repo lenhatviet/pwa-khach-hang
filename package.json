@@ -1,0 +1,9 @@
+{
+  "name": "dem-nay-workspace",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix dem_nay_fullstack",
+    "dev": "npm run dev --prefix dem_nay_fullstack",
+    "start": "npm start --prefix dem_nay_fullstack"
+  }
+}
